@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'screens/ekran_popisa.dart';
+
 void main() {
   runApp(const FilmotekaApp());
 }
@@ -12,8 +14,11 @@ class FilmotekaApp extends StatelessWidget {
     return MaterialApp(
       title: 'Filmoteka',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: Colors.indigo),
-      home: Scaffold(appBar: AppBar(title: const Text('Filmoteka'))),
+      theme: ThemeData(
+        colorSchemeSeed: Colors.indigo,
+        useMaterial3: true,
+      ),
+      home: const MovieListScreen(),
     );
   }
 }
